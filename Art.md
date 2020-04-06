@@ -6,7 +6,7 @@ The game is made with 16bit sprites, both in gameplay and cinematics. It’s sty
 
 The cover art for the japanese version was different to the rest versions delivered to other countries (as usually), in this cover the ilustration follows the manga style fom Area 88. The others use a more formal and sober art style where we see a pilot inside his airship.
 
-{{https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Covers/Area88_Montage_LD.jpg}}
+{{https://github.com/IsmaUPC/Proyecto1_4HD/blob/master/assets/wiki/Imagenes/Covers/Area88_Montage_LD.jpg?raw=true}}
 
 {{https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Covers/236949-u-n-squadron-snes-front-cover.jpg}}
 
