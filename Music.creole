@@ -57,7 +57,7 @@ Sounds when alternating between different options in the main menu, when you are
 # [[Start|https://drive.google.com/open?id=16nmU63uIwlzh8CQFHY4OCWsMRikm_xZH]] Sounds when you choose an option.
 # [[Pause|https://drive.google.com/open?id=1wJ4_VRAyh3BTX_qvDvt5N_BQC-GsT0qv]] Sounds when you pause the game.
 * Effects from our airplane:
-# [[Shoot|https://drive.google.com/open?id=1SEeoq-uQzBQQDLjyKlwk-3m-iixRqgiO]] Sounds every time our ship shoots.
+# [[Shoot|https://drive.google.com/open?id=1fx4HJY3I6ZMjkBtfQOzWnS5CKxHy_E_m]] Sounds every time our ship shoots.
 # [[Life in Danger|https://drive.google.com/open?id=1GZKeDZ-2Y1q29dQxt_rynA23sOhIYLY_]] Sounds immediately after every impact advising of a near death after that impact an our opportunities to complete the level are decreasing.
 # [[Die|https://drive.google.com/open?id=1oojvtrGu13dCgs2yjLUSCO0dfl0FHUcT]] Sounds when our airship is destroyed.
 # [[Turn Around|https://drive.google.com/open?id=1gBKkx_27HN8V5ea7WGmZgsFof_dUa7-Y]] Sounds every time we flip our airplane direction to the opposite.
