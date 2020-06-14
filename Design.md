@@ -4,6 +4,8 @@ The game puts us in the fictional Kingdom of Aslan, whose territory was razed an
 
 For us, the time has come to attack the bases of Project 4 and free Aslan from his tyrannical oppression. To fight against the invading forces, the United Nations Squadron has 3 affected pilots in the only headquarters not taken by Projet 4. the protagonists of this story are Shin Kazama, Mickey Scymon and Greg Gates.
 
+(https://github.com/IsmaUPC/Proyecto1_4HD/blob/master/assets/wiki/Imagenes/02%20Briefing%201(Choose%20Player).jpg?raw=true)
+
 
 # Analysis of each level 
 
@@ -19,12 +21,14 @@ After the introduction we are set on the war map, where we find different missio
 
 **The Map:**
 The war map is our main interactive menu as homebase to decide our next objective. We can see two main areas, the shiny and colored part is the part we can access and the dark and shadowed part is part of the enemy domains, and so unavailable till we progress with the main stages.
+(https://github.com/IsmaUPC/Proyecto1_4HD/blob/master/assets/wiki/Imagenes/02%20Briefing%202(Choose%20Area).jpg?raw=true)
 
 
 Inside every level the player has his own life bar represented as a subdivision of energy shields, the main gun with infinite ammo and the special weapons we equip to our airship.
 
 **The shop:**
 Before every mission you have to prepare yourself or the enemy will destroy you in a short time period of seconds. In the shop you’ll have to choose the airship you consider the best for the mission and equip the additional weapons you can afford with the money you earn.
+(https://github.com/IsmaUPC/Proyecto1_4HD/blob/master/assets/wiki/Imagenes/03%20Store%202.PNG?raw=true)
 
 **Ships:**
 
@@ -39,6 +43,7 @@ Before every mission you have to prepare yourself or the enemy will destroy you 
 * YF-23 Stealth Ray: The YF-23 allows the player to equip a great amount of special weapons. Surprise factor 100% granted. Max Level: 6
 
 * F-200 Efreet: A beautiful jewel, seems so fragile to be real, but be careful, the most expensive airship in the game has the most powerful main shot and has the possibility to carry all special weapons. Max Level: 7
+(https://github.com/IsmaUPC/Proyecto1_4HD/blob/master/assets/wiki/Imagenes/03%20Store.jpg?raw=true)
 
 **Secondary Weapons:**
 
